@@ -1,0 +1,23 @@
+@use "./variables" as *;
+@use "./mixins" as *;
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  background-color: $light-bg;
+  text-align: center;
+  margin-top: 60px;
+  color: $text-dark;
+}
+
+.dark-mode {
+  background-color: $dark-bg;
+  color: $text-light;
+}
+
+.btn-light {
+  @include button-style($primary-color, $text-light);
+}
+
+.btn-dark {
+  @include button-style($text-light, $dark-bg);
+}
